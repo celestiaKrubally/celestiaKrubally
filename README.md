@@ -1,5 +1,4 @@
 <!-- ============================================================
-  REPLACE every YOUR-USERNAME below with your exact GitHub username.
   Replace the LinkedIn URL placeholder too.
 ============================================================ -->
 
@@ -13,7 +12,7 @@
 ![CS](https://img.shields.io/badge/B.S._Computer_Science-2029-7b4397?style=for-the-badge)
 ![Location](https://img.shields.io/badge/New_York,_NY-2c5364?style=for-the-badge&logo=googlemaps&logoColor=white)
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/YOUR-LINKEDIN/)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/celestia-krubally/)
 [![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:celestiakruba@gmail.com)
 
 </div>
@@ -145,7 +144,7 @@ A web server built from scratch in C over raw TCP sockets.
 - Talks to a backend lookup server over a persistent socket and renders results as HTML tables
 - Includes an HTTP/1.0 client with DNS lookup and response parsing
 
-[🔗 View repo](https://github.com/YOUR-USERNAME/YOUR-REPO-NAME)
+[🔗 View repo](https://github.com/celestiaKrubally/YOUR-REPO-NAME)
 
 </td>
 <td width="50%" valign="top">
@@ -159,7 +158,7 @@ A Python web suite for comparing AI outputs side by side.
 - **10+ feature/UX improvements** over 5 PM feedback rounds
 - Role-restricted admin portal on Vercel with **2-tier RBAC**
 
-[🔗 View repo](https://github.com/YOUR-USERNAME/YOUR-REPO-NAME)
+[🔗 View repo](https://github.com/celestiaKrubally/YOUR-REPO-NAME)
 
 </td>
 </tr>
@@ -195,7 +194,7 @@ A Python web suite for comparing AI outputs side by side.
 <div align="center">
 
 <!-- Appears after you add the workflow (.github/workflows/gravity.yml) and it runs once -->
-<img src="https://raw.githubusercontent.com/YOUR-USERNAME/YOUR-USERNAME/output/gravity.svg" alt="Contribution graph falling onto my name" width="100%"/>
+<img src="https://raw.githubusercontent.com/celestiaKrubally/celestiaKrubally/output/gravity.svg" alt="Contribution graph falling onto my name" width="100%"/>
 
 </div>
 
@@ -205,10 +204,10 @@ A Python web suite for comparing AI outputs side by side.
 
 <div align="center">
 
-<img height="180" src="https://github-readme-stats.vercel.app/api?username=YOUR-USERNAME&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0d1117" alt="GitHub stats"/>
-<img height="180" src="https://github-readme-stats.vercel.app/api/top-langs/?username=YOUR-USERNAME&layout=compact&theme=tokyonight&hide_border=true&bg_color=0d1117" alt="Top languages"/>
+<img height="180" src="https://github-readme-stats.vercel.app/api?username=celestiaKrubally&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0d1117" alt="GitHub stats"/>
+<img height="180" src="https://github-readme-stats.vercel.app/api/top-langs/?username=celestiaKrubally&layout=compact&theme=tokyonight&hide_border=true&bg_color=0d1117" alt="Top languages"/>
 
-<img src="https://github-readme-streak-stats.herokuapp.com/?user=YOUR-USERNAME&theme=tokyonight&hide_border=true&background=0d1117" alt="GitHub streak"/>
+<img src="https://github-readme-streak-stats.herokuapp.com/?user=celestiaKrubally&theme=tokyonight&hide_border=true&background=0d1117" alt="GitHub streak"/>
 
 </div>
 
