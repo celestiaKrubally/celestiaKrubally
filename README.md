@@ -166,7 +166,7 @@ A Python web suite for comparing AI outputs side by side.
 
 ## 📫 Let's Connect
 
-I'm always up for talking about software, research, and building things. Reach out on [LinkedIn](https://www.linkedin.com/in/YOUR-LINKEDIN/) or [email me](mailto:celestiakruba@gmail.com).
+I'm always up for talking about software, research, and building things. Reach out on [LinkedIn](https://www.linkedin.com/in/celestia-krubally/) or [email me](mailto:celestiakruba@gmail.com).
 
 <div align="center">
 
