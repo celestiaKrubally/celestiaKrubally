@@ -6,10 +6,10 @@
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f2027,50:2c5364,100:7b4397&height=220&section=header&text=Celestia%20Krubally&fontSize=56&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Software%20Engineer%20%C2%B7%20Builder%20%C2%B7%20Columbia%20Engineering&descAlignY=60&descSize=18" width="100%" alt="Celestia Krubally banner"/>
 
-[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=B388FF&center=true&vCenter=true&width=700&lines=Full+stack+dev+%7C+React+Native+%2B+Node+%2B+PostgreSQL;I+write+C+servers+from+scratch+(sockets+and+all);I+build+AI+products+people+actually+use;Sophomore+%40+Columbia+Engineering+%C2%B7+Class+of+2029)](https://git.io/typing-svg)
+[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=B388FF&center=true&vCenter=true&width=700&lines=Full+stack+dev+%7C+React+Native+%2B+Node+%2B+PostgreSQL;I+write+C+servers+from+scratch+(sockets+and+all);I+build+AI+products+people+actually+use;Sophomore+%40+Columbia+Engineering+%C2%B7)](https://git.io/typing-svg)
 
 ![Columbia](https://img.shields.io/badge/Columbia_Engineering-B9D9EB?style=for-the-badge&logo=columbia&logoColor=black)
-![CS](https://img.shields.io/badge/B.S._Computer_Science-2029-7b4397?style=for-the-badge)
+![CS](https://img.shields.io/badge/B.S._Computer_Science--7b4397?style=for-the-badge)
 ![Location](https://img.shields.io/badge/New_York,_NY-2c5364?style=for-the-badge&logo=googlemaps&logoColor=white)
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/celestia-krubally/)
@@ -25,7 +25,7 @@
 class Celestia:
     def __init__(self):
         self.school   = "Columbia University, Fu Foundation School of Engineering"
-        self.major    = "B.S. Computer Science (May 2029)"
+        self.major    = "B.S. Computer Science"
         self.based_in = "New York, NY"
         self.now      = ["Full Stack Dev Intern @ iRize - Resilience, Inc.",
                          "Research Assistant @ Darcy Kelley Neuroscience Lab"]
@@ -119,7 +119,7 @@ A Python web suite for comparing AI outputs side by side.
 
 ## 🎓 Education & Recognition
 
-**Columbia University, Fu Foundation School of Engineering** · B.S. Computer Science · May 2029
+**Columbia University, Fu Foundation School of Engineering** · B.S. Computer Science ·
 > Data Structures · Advanced Programming (C, Unix/Linux) · Computer Science for Engineers (Python) · AI Project Development · Multivariable Calculus
 
 🏅 **Columbia Engineering A. Peers Montgomery Memorial Scholar**
