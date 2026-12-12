@@ -128,27 +128,7 @@ A Python web suite for comparing AI outputs side by side.
 `NSBE` · `ColorStack Scholar` · `Rewriting the Code` · `Google Code Next Scholar` · `NCWIT Aspirations in Computing Maryland Awardee`
 
 ---
-
-## 🕹️ Currently Vibing
-
-<div align="center">
-
-<!-- Upload your own GIF to an "images" folder in this repo, name it vibe.gif, and it will show here -->
-<img src="images/vibe.gif" width="300" alt="my gif"/>
-
-</div>
-
 ---
-
-## 🌌 My Contribution Graph, Under Gravity
-
-<div align="center">
-
-<!-- Appears after you add the workflow (.github/workflows/gravity.yml) and it runs once -->
-<img src="https://raw.githubusercontent.com/celestiaKrubally/celestiaKrubally/output/gravity.svg" alt="Contribution graph falling onto my name" width="100%"/>
-
-</div>
-
 ---
 
 ## 📊 GitHub Stats
