@@ -1,0 +1,32 @@
+name: Generate Contribution Gravity
+
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: '0 0 * * *'
+  push:
+    branches:
+      - main
+
+permissions:
+  contents: write
+
+jobs:
+  gravity:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v6
+      - uses: flycran/github-gravity@v1
+        with:
+          username: celestiaKrubally
+          text: Celestia
+          output-path: deploy/gravity.svg
+          text-color: '#b388ff'
+          shape: square
+      - uses: peaceiris/actions-gh-pages@v4
+        with:
+          github_token: ${{ secrets.GITHUB_TOKEN }}
+          publish_dir: ./deploy
+          publish_branch: output
+          keep_files: false
+          force_orphan: true
