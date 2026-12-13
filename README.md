@@ -7,7 +7,7 @@
 
 <br>
 
-# Celestia Krubally
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f2027,50:2c5364,100:7b4397&height=220&section=header&text=Celestia%20Krubally&fontSize=56&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Software%20Engineer%20%C2%B7%20Builder%20%C2%B7%20Columbia%20Engineering&descAlignY=60&descSize=18" width="100%" alt="Celestia Krubally banner"/>
 
 Computer Science at Columbia Engineering · New York, NY
 
