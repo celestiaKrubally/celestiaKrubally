@@ -116,32 +116,11 @@ A Python web suite for comparing AI outputs side by side.
 </table>
 
 ---
-
-## 🎓 Education & Recognition
-
-**Columbia University, Fu Foundation School of Engineering** · B.S. Computer Science ·
-> Data Structures · Advanced Programming (C, Unix/Linux) · Computer Science for Engineers (Python) · AI Project Development · Multivariable Calculus
-
-🏅 **Columbia Engineering A. Peers Montgomery Memorial Scholar**
-
-**Communities & Programs:**
 `NSBE` · `ColorStack Scholar` · `Rewriting the Code` · `Google Code Next Scholar` · `NCWIT Aspirations in Computing Maryland Awardee`
 
 ---
 ---
 ---
-
-## 📊 GitHub Stats
-
-<div align="center">
-
-<img height="180" src="https://github-readme-stats.vercel.app/api?username=celestiaKrubally&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0d1117" alt="GitHub stats"/>
-<img height="180" src="https://github-readme-stats.vercel.app/api/top-langs/?username=celestiaKrubally&layout=compact&theme=tokyonight&hide_border=true&bg_color=0d1117" alt="Top languages"/>
-
-<img src="https://github-readme-streak-stats.herokuapp.com/?user=celestiaKrubally&theme=tokyonight&hide_border=true&background=0d1117" alt="GitHub streak"/>
-
-</div>
-
 ---
 
 ## 📫 Let's Connect
