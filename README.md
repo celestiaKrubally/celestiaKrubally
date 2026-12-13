@@ -9,7 +9,7 @@
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f2027,50:2c5364,100:7b4397&height=220&section=header&text=Celestia%20Krubally&fontSize=56&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Software%20Engineer%20%C2%B7%20Builder%20%C2%B7%20Columbia%20Engineering&descAlignY=60&descSize=18" width="100%" alt="Celestia Krubally banner"/>
 
-Computer Science at Columbia Engineering · New York, NY
+HI NICE TO SEE YOU!!
 
 [![Typing SVG](https://readme-typing-svg.demolab.com?font=Inter&weight=500&size=18&pause=1300&color=8B7FD1&center=true&vCenter=true&width=620&height=34&lines=Full+stack+with+React+Native%2C+Node%2C+PostgreSQL;C+servers+from+scratch%2C+sockets+and+all;AI+products+people+actually+use;Dragons.+Many+dragons.)](https://celestiakrubally.github.io)
 
