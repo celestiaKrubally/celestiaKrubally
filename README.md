@@ -21,7 +21,7 @@
 
 ## About
 
-I build things end to end: mobile apps with real databases, AI products with real users, and low-level C that talks straight to the network. I like projects where I can see something work and put it in front of people.
+I build things end to end: mobile apps with databases, AI products with users, and low-level C that talks straight to the network. I like projects where I can see something work and put it in front of people.
 
 `shipping real products` `systems programming` `AI + data`
 
