@@ -65,7 +65,7 @@ flowchart LR
 - **10+ feature and UX improvements** over 5 rounds of PM feedback
 - Role-restricted admin portal on Vercel with **2-tier RBAC**
 
-[View repo]([https://github.com/celestiaKrubally/YOUR-REPO-NAME](https://github.com/celestiaKrubally/Humor-Flavor-Tool))
+[View repo]([(https://github.com/celestiaKrubally/Humor-Flavor-Tool)])
 
 ---
 
