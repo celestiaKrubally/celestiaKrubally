@@ -40,7 +40,7 @@ I build things end to end: mobile apps with databases, AI products with users, a
 - Talks to a backend lookup server over a persistent socket and renders results as HTML tables
 - Includes an HTTP/1.0 client with DNS lookup and response parsing
 
-[View repo](https://github.com/celestiaKrubally/YOUR-REPO-NAME)
+[View repo](link coming)
 
 ```mermaid
 flowchart LR
@@ -65,7 +65,7 @@ flowchart LR
 - **10+ feature and UX improvements** over 5 rounds of PM feedback
 - Role-restricted admin portal on Vercel with **2-tier RBAC**
 
-[View repo](https://github.com/celestiaKrubally/YOUR-REPO-NAME)
+[View repo]([https://github.com/celestiaKrubally/YOUR-REPO-NAME](https://github.com/celestiaKrubally/Humor-Flavor-Tool))
 
 ---
 
